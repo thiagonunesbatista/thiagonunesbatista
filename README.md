@@ -44,6 +44,7 @@ You can browse them at [codigoaoponto.com/en/tools](https://codigoaoponto.com/en
 ### Latest YouTube videos
 
 <!-- YOUTUBE:START -->
+- [O Node.js se chamava server](https://www.youtube.com/watch?v=qPysM91bji0)
 - [Como funciona um site por dentro? Do GTA 6 na Amazon até o código](https://www.youtube.com/watch?v=1-kSAB82tb8)
 - [Como o Vue.js sabe o que atualizar na tela? Reatividade e Virtual DOM](https://www.youtube.com/watch?v=UsPaJ1VInoU)
 - [Nuxt 4.7: novidades, WebMCP, Nitro 3 e melhorias de desempenho](https://www.youtube.com/watch?v=9tgAD8qh-cs)
@@ -53,7 +54,6 @@ You can browse them at [codigoaoponto.com/en/tools](https://codigoaoponto.com/en
 - [Como usar o Claude AI e o Claude Code em português](https://www.youtube.com/shorts/W7SId84Mc3I)
 - [O que são tokens e por que o Claude tem limite &lpar;Aula 2&rpar;](https://www.youtube.com/watch?v=XFOLyBLgMQY)
 - [Qual a diferença entre Claude e Claude Code &lpar;Aula 1&rpar;](https://www.youtube.com/watch?v=MOss-aQ522Q)
-- [Curso de Claude grátis em português &lpar;apresentação&rpar;](https://www.youtube.com/watch?v=85EsBzpj930)
 <!-- YOUTUBE:END -->
 
 ### Latest articles on DEV
