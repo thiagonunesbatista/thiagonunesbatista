@@ -44,6 +44,7 @@ You can browse them at [codigoaoponto.com/en/tools](https://codigoaoponto.com/en
 ### Latest YouTube videos
 
 <!-- YOUTUBE:START -->
+- [Node.js por que Vite, Nuxt e Next.js usam Node](https://www.youtube.com/shorts/TG8ifWlDEyI)
 - [Node.js já se chamou server em 2009](https://www.youtube.com/shorts/HjGwLRk67qc)
 - [O Node.js se chamava server](https://www.youtube.com/watch?v=qPysM91bji0)
 - [Como funciona um site por dentro? Do GTA 6 na Amazon até o código](https://www.youtube.com/watch?v=1-kSAB82tb8)
@@ -53,7 +54,6 @@ You can browse them at [codigoaoponto.com/en/tools](https://codigoaoponto.com/en
 - [Fiz o meu GTA VI com IA](https://www.youtube.com/shorts/8bisdjeMIJ8)
 - [Como um vibe coder faria o GTA 6?](https://www.youtube.com/watch?v=CTKdjis-eWY)
 - [Como usar o Claude AI e o Claude Code em português](https://www.youtube.com/shorts/W7SId84Mc3I)
-- [O que são tokens e por que o Claude tem limite &lpar;Aula 2&rpar;](https://www.youtube.com/watch?v=XFOLyBLgMQY)
 <!-- YOUTUBE:END -->
 
 ### Latest articles on DEV
