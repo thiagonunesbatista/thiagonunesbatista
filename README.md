@@ -44,6 +44,7 @@ You can browse them at [codigoaoponto.com/en/tools](https://codigoaoponto.com/en
 ### Latest YouTube videos
 
 <!-- YOUTUBE:START -->
+- [Qual modelo do Claude usar? Haiku, Sonnet, Opus ou Fable &lpar;Aula 4&rpar;](https://www.youtube.com/watch?v=eS2aZvTl6GE)
 - [Node.js venceu o Deno?](https://www.youtube.com/shorts/vojVJGuW2j4)
 - [Node.js por que Vite, Nuxt e Next.js usam Node](https://www.youtube.com/shorts/TG8ifWlDEyI)
 - [Node.js já se chamou server em 2009](https://www.youtube.com/shorts/HjGwLRk67qc)
@@ -53,7 +54,6 @@ You can browse them at [codigoaoponto.com/en/tools](https://codigoaoponto.com/en
 - [Nuxt 4.7: novidades, WebMCP, Nitro 3 e melhorias de desempenho](https://www.youtube.com/watch?v=9tgAD8qh-cs)
 - [Janela de contexto e por que o Claude esquece &lpar;Aula 3&rpar;](https://www.youtube.com/watch?v=Gb7WW4ZVd1M)
 - [Fiz o meu GTA VI com IA](https://www.youtube.com/shorts/8bisdjeMIJ8)
-- [Como um vibe coder faria o GTA 6?](https://www.youtube.com/watch?v=CTKdjis-eWY)
 <!-- YOUTUBE:END -->
 
 ### Latest articles on DEV
