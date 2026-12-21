@@ -44,6 +44,7 @@ You can browse them at [codigoaoponto.com/en/tools](https://codigoaoponto.com/en
 ### Latest YouTube videos
 
 <!-- YOUTUBE:START -->
+- [Skill do Claude gasta token?](https://www.youtube.com/shorts/J4g7epvPAMw)
 - [Por que o Claude não usa a sua skill](https://www.youtube.com/shorts/NGtgdStzhYY)
 - [O que são Skills no Claude e como criar a sua &lpar;Aula 5&rpar;](https://www.youtube.com/watch?v=fn5Xfdwj1eo)
 - [Qual modelo do Claude usar? Haiku, Sonnet, Opus ou Fable &lpar;Aula 4&rpar;](https://www.youtube.com/watch?v=eS2aZvTl6GE)
@@ -53,7 +54,6 @@ You can browse them at [codigoaoponto.com/en/tools](https://codigoaoponto.com/en
 - [O Node.js se chamava server](https://www.youtube.com/watch?v=qPysM91bji0)
 - [Como funciona um site por dentro? Do GTA 6 na Amazon até o código](https://www.youtube.com/watch?v=1-kSAB82tb8)
 - [Como o Vue.js sabe o que atualizar na tela? Reatividade e Virtual DOM](https://www.youtube.com/watch?v=UsPaJ1VInoU)
-- [Nuxt 4.7: novidades, WebMCP, Nitro 3 e melhorias de desempenho](https://www.youtube.com/watch?v=9tgAD8qh-cs)
 <!-- YOUTUBE:END -->
 
 ### Latest articles on DEV
