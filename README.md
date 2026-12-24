@@ -44,6 +44,7 @@ You can browse them at [codigoaoponto.com/en/tools](https://codigoaoponto.com/en
 ### Latest YouTube videos
 
 <!-- YOUTUBE:START -->
+- [Skill do GitHub é segura? Cuidado antes de instalar no Claude](https://www.youtube.com/shorts/9lNdDZpG5a4)
 - [O que é skill no Claude e para que serve](https://www.youtube.com/shorts/n9kFe5jaCTk)
 - [Skill do Claude gasta token?](https://www.youtube.com/shorts/J4g7epvPAMw)
 - [Por que o Claude não usa a sua skill](https://www.youtube.com/shorts/NGtgdStzhYY)
@@ -53,7 +54,6 @@ You can browse them at [codigoaoponto.com/en/tools](https://codigoaoponto.com/en
 - [Node.js por que Vite, Nuxt e Next.js usam Node](https://www.youtube.com/shorts/TG8ifWlDEyI)
 - [Node.js já se chamou server em 2009](https://www.youtube.com/shorts/HjGwLRk67qc)
 - [O Node.js se chamava server](https://www.youtube.com/watch?v=qPysM91bji0)
-- [Como funciona um site por dentro? Do GTA 6 na Amazon até o código](https://www.youtube.com/watch?v=1-kSAB82tb8)
 <!-- YOUTUBE:END -->
 
 ### Latest articles on DEV
